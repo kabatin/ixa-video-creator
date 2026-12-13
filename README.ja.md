@@ -13,6 +13,12 @@
 | ![Demo: drop a song onto an empty project, it is analysed, section boundaries become cuts in one click, the cuts become shots, each shot gets a take from its start frame, and the whole thing plays back in sync with the music](./docs/images/demo.webp) | ![The AI agent tab: the creator asks for a one-line summary of every shot, the agent reads the project and answers in a list; then asks for a sound effect on the whale's tail, the agent starts a motion analysis and stops at a confirmation card with Run, Cancel and "don't ask again in this task"; the creator cancels and the agent offers two other ways](./docs/images/agent-chat.webp) |
 | 曲を落とす → セクションの境目で切る → Shot → Shot ごとに Take → 通しで再生。 | ふつうの言葉で頼む。読むだけならすぐ動き、生成・削除・書き出しは「実行」を押すまで待つ。 |
 
+## 96 秒でわかる
+
+https://github.com/user-attachments/assets/9d9f8910-cc3c-47ed-acb0-a5237dde07aa
+
+<sub>曲の読み込みから書き出しまでを、ナレーションと字幕つきで順に見せる解説動画。[高画質版（1080p・114MB）](https://github.com/kabatin/ixa-video-creator/releases/download/v0.8.4/iXA-full-v1.mp4)</sub>
+
 ## このツールで作ったもの
 
 https://github.com/user-attachments/assets/ff89e46d-f9cb-4b11-9fcd-0cfde1dc8bf1

@@ -14,6 +14,12 @@ Claude Code / Codex over MCP) to run the whole edit.
 | ![Demo: drop a song onto an empty project, it is analysed, section boundaries become cuts in one click, the cuts become shots, each shot gets a take from its start frame, and the whole thing plays back in sync with the music](./docs/images/demo.webp) | ![The AI agent tab: the creator asks for a one-line summary of every shot, the agent reads the project and answers in a list; then asks for a sound effect on the whale's tail, the agent starts a motion analysis and stops at a confirmation card with Run, Cancel and "don't ask again in this task"; the creator cancels and the agent offers two other ways](./docs/images/agent-chat.webp) |
 | Drop a song → cut at its section boundaries → shots → a take for every shot → play it through. | Ask in plain words. Reads run straight away; anything that generates, deletes or exports waits for your OK. |
 
+## The whole flow in 96 seconds
+
+https://github.com/user-attachments/assets/9d9f8910-cc3c-47ed-acb0-a5237dde07aa
+
+<sub>A walkthrough from loading a song to the export. Narration and subtitles are in Japanese. [Full quality (1080p, 114 MB)](https://github.com/kabatin/ixa-video-creator/releases/download/v0.8.4/iXA-full-v1.mp4)</sub>
+
 ## Made with it
 
 https://github.com/user-attachments/assets/ff89e46d-f9cb-4b11-9fcd-0cfde1dc8bf1
